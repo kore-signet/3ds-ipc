@@ -1,0 +1,3 @@
+[workspace]
+members = ["ds-ipc", "ds-ipc-macros"]
+resolver = "3"

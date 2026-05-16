@@ -1,0 +1,11 @@
+[package]
+name = "ds-ipc"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ds-ipc-macros = { path = "../ds-ipc-macros" }
+mycelium-bitfield = "0.1.5"
+ctru-rs = { git = "https://github.com/rust3ds/ctru-rs" }
+ctru-sys = { git = "https://github.com/rust3ds/ctru-rs" }
+smallvec = { version = "1.15.1", features = ["union", "const_generics", "const_new"] }
